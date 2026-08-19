@@ -26,8 +26,4 @@ Then open `http://localhost:8080`.
 4. Leave the build command empty and set the output directory to `.`.
 5. Click **Deploy**.
 
-## Personal details
-
-- Email: parsamh8@gmail.com
-- LinkedIn: https://www.linkedin.com/in/parsamh/
 # parsa-audio-portfolio
